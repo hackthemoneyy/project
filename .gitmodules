@@ -1,0 +1,9 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/hackthemoneyy/app.git
+[submodule "mpcserver"]
+	path = mpcserver
+	url = https://github.com/hackthemoneyy/mpcserver.git
+[submodule "mpcrelay"]
+	path = mpcrelay
+	url = https://github.com/hackthemoneyy/mpcrelay.git
